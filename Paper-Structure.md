@@ -23,7 +23,7 @@ Energy Efficient Environmental Monitoring System Using ConvNN for Wireless Image
 ## 이미지를 압축하는 부분(1.5 page)
 * Resize(**전체 이미지를 담고있어야하는 이유**)
 * color quantization (다른 알고리즘들과의 비교 필요?- 교수님논문 가지고 오는거 가능??)
-## 이미지를 분류하는 부분(1 page - ~6p)
+## 이미지를 분류하는 부분(1 page)
 * Augmentation
 * Deep learning Model
 
