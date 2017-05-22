@@ -4,7 +4,10 @@ Energy Efficient Environmental Monitoring System Using ConvNN for Wireless Image
 # Introduction(1.5p with title, authors, abstract)
 * 비슷한 연구들(environmental monitoring)
 * Contribution
-
+    * We suggest energy efficient system architecture for monitoring environmental phenomena using wireless image sensor networks.
+    * For building autonomous classifying system, we built a deep learning model using state-of-arts network model.
+    * We applied image processing for raw image to reduce amount of data to be transmitted and evaluate the relation between traffic and classification accuracy.
+    
 # Problem Statement and Motivation(1.5p ~3p)
 * 이미지 데이터는 너무 커
     * 에너지 소비량 큼
