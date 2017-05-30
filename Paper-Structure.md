@@ -35,8 +35,8 @@ Energy Efficient Environmental Monitoring System Using ConvNN for Wireless Image
 * Accuracy
 * 전송량 대비
 * 전력측정 (1페이지)
-    * TelosB
+    * ~~TelosB~~
     * SAMR21
-    * Mica
+    * ~~Mica~~
 # Related Works(0.5 page - 8.5~p)
 # Contribtion(0.5page - ~9p)
