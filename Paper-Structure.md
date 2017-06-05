@@ -15,6 +15,7 @@ Energy Efficient Environmental Monitoring System Using ConvNN for Wireless Image
     * 1채널 GrayScale 영상 (Feature가 1개 뿐)
     * 사진의 히스토그램 분포가 비슷비슷해.
         * 히스토그램 분포가 비슷한 여러 그림들.
+![histogram](https://github.com/Jungmo/BirdCNN/blob/master/readme_img/correlation.png?raw=true)
     * 각 둥지마다의 모델을 만들어야해.
         * 각 둥지마다 들어오는 빛의 양, 둥지의 구성 등이 다르기 때문에 단일 모델은 힘들어.
             * 같은 클래스인데 다른 둥지라서 히스토그램이 다름.
