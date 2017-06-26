@@ -22,16 +22,23 @@
 ## Color Quantization
 * Quantization을 어떻게 했어?
     * Nearest color
-        * <a href=https://en.wikipedia.org/wiki/Color_quantization>링크에 잘 나타나있음..
+        * <a href=https://en.wikipedia.org/wiki/Color_quantization> 위키피디아
         * 위의 내용에 if palette is fixed, 부분에서.
             * palette를 어떻게 고정시켰는지, 서버와 mote간의 약속.
             * 초항과 공차가 다른 등차수열로 항의 개수가 총 8, 16, 32 개가 되는 시점.
         * 다른 방법인 k-means, Fuzzy C Means, paritcle swarm optimization 간의 비교??
-            * https://www.mii.lt/informatica/pdf/INFO1023.pdf
+            * https://www.mii.lt/informatica/pdf/INFO1023.pdf quantization 논문
+* Color Quantization 후에 사진이 얼마나 깨졌지?
+
 # image classification
+## Image Augmentation
+* Augmentation의 필요성
+    * Environmental phenomena의 특성상 클래스의 치우침이 있을 수 있다.
 # selecting parameter
 # computational cost & power consumption
 # scenario
 # evaluation
+* Distortion - Accuracy
+* Energy Consumption - Accuracy
 # related work
 # conclusion
