@@ -1,5 +1,9 @@
 # abstract
 # introduction
+# contribution
+* CNN을 활용한 image classification을 할 때, image quality와 classification accuracy 간에 상관관계에 대해서 분석하였다. evaluation을 통해 low quality의 이미지도 classification-accuracy의 성능이 우수함을 보였다.
+* 기존의 data process의 간소화로 High computational 방식 (고성능 디바이스 - 예: server)에 비의존적이다. 모든 프로세스는 image classification을 제외한 모두 embedded board에서 low computational 방식으로 동작한다.
+* 한정적인 resource를 사용하는 embedded board를 고려했을 때, low computational 방식을 통해 energy efficiency를 높였다. 특히, embedded board에서의 on-board color quantization 방식으로 low complexity를 유지하고, resize 방식으로 radio duty cycle도 향상 되었다. 
 # resize & color quantization
 ## Resize
 * Crop이 아닌 Resize인 이유
