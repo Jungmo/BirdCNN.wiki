@@ -1,5 +1,6 @@
 # abstract
 # introduction
+기존 방법을 적용하기 어렵다는 내용과 어려운 이유를, 이미지간의 유사도를 하나로 들고, 데이터셋에 따라서 classification 알고리즘이 바뀌어야한다.
 # contribution
 * CNN을 활용한 image classification을 할 때, image quality와 classification accuracy 간에 상관관계에 대해서 분석하였다. evaluation을 통해 low quality의 이미지도 classification-accuracy의 성능이 우수함을 보였다.
 * 기존의 data process의 간소화로 High computational 방식 (고성능 디바이스 - 예: server)에 비의존적이다. 모든 프로세스는 image classification을 제외한 모두 embedded board에서 low computational 방식으로 동작한다.
