@@ -36,6 +36,7 @@
 * Color Quantization 후에 사진이 얼마나 깨졌지?
 
 # image classification
+아웃라이어 제거 
 ## Image Augmentation
 * Augmentation의 필요성
     * Environmental phenomena의 특성상 클래스의 치우침이 있을 수 있다.
