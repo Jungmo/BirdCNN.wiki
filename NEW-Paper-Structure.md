@@ -1,13 +1,5 @@
 # abstract
 
-# image classification
-아웃라이어 제거 
-## Image Augmentation
-* Augmentation의 필요성
-    * Environmental phenomena의 특성상 클래스의 치우침이 있을 수 있다.
-* Augmentation 기법
-* Augmentation 결과
-
 # selecting parameter
 * 여기는 evaluation과 묶어야할까??
 * 아니면 여기서 size와 color 파라미터들이 얼마나 distortion 시키는지를 해야할지..
